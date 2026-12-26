@@ -8,7 +8,7 @@ SupaBird is a paid app with a free trial; there is no free plan.
 
 ## Requirements
 
-- Medusa 2.17.2 or later (tested on 2.25.5)
+- Medusa 2.17.2 or later (tested on 2.18.0 and 2.25.5)
 - A SupaBird account and an API key (Profile → API & Apps)
 
 ## Install
@@ -16,6 +16,8 @@ SupaBird is a paid app with a free trial; there is no free plan.
 ```bash
 npm install medusa-plugin-supabird
 ```
+
+Medusa 2.25.5 itself requires React 19. If `npm install` reports a React conflict in your Medusa project, update `react` and `react-dom` there to 19.
 
 Add the key to your environment:
 

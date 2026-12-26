@@ -44,7 +44,7 @@
     "build": "medusa plugin:build",
     "dev": "medusa plugin:develop",
     "test": "medusa plugin:build && node --test test/*.test.mjs",
-    "prepublishOnly": "medusa plugin:build"
+    "prepack": "medusa plugin:build && node scripts/check-build.js"
   },
   "devDependencies": {
     "@medusajs/admin-sdk": "2.25.5",
@@ -72,6 +72,14 @@
     "@medusajs/js-sdk": "^2.17.2",
     "@medusajs/medusa": "^2.17.2",
     "@medusajs/ui": "^4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@medusajs/js-sdk": {
+      "optional": true
+    },
+    "@medusajs/ui": {
+      "optional": true
+    }
   },
   "engines": {
     "node": ">=20"
